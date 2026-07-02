@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>課題管理 | CampusMate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>📚 CampusMate</h1>
+</header>
+
+<nav>
+    <a href="index.html">🏠 ホーム</a>
+    <a href="timetable.html">📅 時間割</a>
+    <a href="tasks.html">📝 課題</a>
+</nav>
+
+<main>
+
+<h2>📝 課題管理</h2>
+
+<input type="text" id="taskInput" placeholder="課題名を入力">
+
+<input type="date" id="deadline">
+
+<button onclick="addTask()">追加</button>
+
+<ul id="taskList"></ul>
+
+</main>
+
+<footer>
+    © CampusMate
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
